@@ -1,4 +1,4 @@
-From 6f211537cc51525fddc61b6af56ec814ba44fc40 Mon Sep 17 00:00:00 2001
+From 522eb96525eebcc0fde047603f00c8df15fd98ef Mon Sep 17 00:00:00 2001
 From: mprahl <mprahl@redhat.com>
 Date: Thu, 16 Jun 2022 22:26:53 +0200
 Subject: [PATCH] Remove the bundled decorator package
@@ -27,12 +27,12 @@ index 59efb6c..0675ae1 100644
 -This product bundles decorator 4.0.10 which is available under a "2-clause BSD"
 -license. For details, see prometheus_client/decorator.py.
 diff --git a/prometheus_client/context_managers.py b/prometheus_client/context_managers.py
-index b229b17..32eb6f6 100644
+index 3988ec2..4ff071b 100644
 --- a/prometheus_client/context_managers.py
 +++ b/prometheus_client/context_managers.py
-@@ -6,7 +6,7 @@ from typing import Any, Callable, Optional, Type, TYPE_CHECKING, TypeVar
- if sys.version_info >= (3, 8, 0):
-     from typing import Literal
+@@ -5,7 +5,7 @@ from typing import (
+     Union,
+ )
  
 -from .decorator import decorate
 +from decorator import decorate
@@ -473,7 +473,7 @@ index 1ad2c97..0000000
 -    gen_func_dec.__name__ = 'dispatch_on' + dispatch_str
 -    return gen_func_dec
 diff --git a/setup.py b/setup.py
-index 733b5e5..369f483 100644
+index 92f6f47..25c4843 100644
 --- a/setup.py
 +++ b/setup.py
 @@ -26,6 +26,7 @@ setup(
@@ -516,5 +516,5 @@ index 6f7c9d1..0555e08 100644
      """
      Assert that a function call falls with a ValueError exception containing
 -- 
-2.37.3
+2.41.0
 

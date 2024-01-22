@@ -11,7 +11,7 @@
 %global srcname prometheus_client
 
 Name:           python-%{srcname}
-Version:        0.17.1
+Version:        0.18.0
 Release:        %autorelease
 Summary:        Python client for Prometheus
 
@@ -71,6 +71,9 @@ sed -i -e '1{/^#!/d}' prometheus_client/__init__.py
 %{?python_extras_subpkg:%ghost %{python3_sitelib}/%{srcname}-*.egg-info/}
 
 %changelog
+* Wed Nov 15 2023 Kai A. Hiller <V02460@gmail.com> - 0.18.0-1
+- Update to v0.18.0
+
 * Sat Aug 19 2023 Kai A. Hiller <V02460@gmail.com> - 0.17.1-1
 - Update to v1.17.1
 
